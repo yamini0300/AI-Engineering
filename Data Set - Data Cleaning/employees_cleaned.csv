@@ -1,0 +1,101 @@
+employee_id,name,age,department,job_title,city,experience_years,salary_usd,rating,remote,join_date
+116,Olivia Novak,33.0,Sales,Sales Manager,Singapore,7,108600,2.5,Yes,2024-04-03
+135,Sophia Lopez,32.0,Hr,HR Specialist,London,2,60400,3.5,No,2025-08-26
+159,Olivia Kumar,36.0,Engineering,Software Engineer,Singapore,12,112500,3.5,Yes,2021-05-17
+196,Sophia Wilson,28.0,Engineering,Software Engineer,London,4,103700,4.0,No,2022-10-04
+106,Meera Brown,33.0,Hr,HR Manager,Bangalore,10,101500,3.5,Yes,2023-10-29
+107,Wei Larsen,30.0,Engineering,Engineering Manager,Bangalore,6,170800,4.0,No,2023-06-20
+141,Kofi Reddy,24.0,Data,Data Analyst,New York,2,77100,2.5,Yes,2024-02-29
+148,Priya Larsen,32.0,Data,Data Analyst,London,2,82200,2.5,No,2024-02-15
+191,Emma Nair,34.0,Engineering,Software Engineer,London,9,108700,5.0,Yes,2020-04-05
+184,Noah Khan,30.0,Engineering,Engineering Manager,Unknown,7,181200,4.0,Yes,2021-03-13
+178,Wei Mensah,37.0,Hr,HR Manager,Bangalore,12,104000,4.0,Yes,2019-12-04
+190,Olivia Lopez,38.0,Data,Data Scientist,New York,10,142500,4.5,Yes,2022-01-06
+171,Rahul Smith,24.0,Hr,HR Specialist,Bangalore,1,57200,3.0,No,2025-11-15
+199,Fatima Kumar,22.0,Hr,HR Specialist,Singapore,0,60000,5.0,Yes,2026-08-04
+162,Liam Lopez,35.0,Data,Data Scientist,New York,10,132700,4.0,Yes,2022-07-23
+110,Liam Reddy,26.0,Engineering,Software Engineer,Toronto,4,97300,3.0,No,2025-11-03
+126,Rahul Silva,27.0,Engineering,Senior Engineer,New York,5,154000,5.0,Yes,2023-04-18
+166,Kofi Mensah,38.0,Engineering,Software Engineer,Singapore,10,118800,3.5,Yes,2026-02-02
+158,Arjun Lopez,23.0,Data,Data Analyst,New York,0,86700,5.0,Yes,2026-11-01
+194,Rahul Reddy,33.0,Engineering,Senior Engineer,Bangalore,9,154300,3.0,Yes,2023-04-29
+124,Rahul Larsen,33.0,Engineering,Software Engineer,New York,6,112500,4.5,Yes,2025-09-24
+181,Mia Smith,30.0,Hr,HR Manager,London,8,102400,4.5,Yes,2025-10-17
+118,Carlos Iyer,30.0,Engineering,Software Engineer,Singapore,7,109300,2.5,No,2022-08-17
+105,Vikram Iyer,36.0,Engineering,Software Engineer,Singapore,8,114500,4.0,No,2024-11-17
+179,Liam Mensah,26.0,Data,Data Analyst,Toronto,4,84400,5.0,No,2026-05-29
+187,Yuki Tanaka,45.0,Data,ML Engineer,Bangalore,18,179400,3.5,No,2022-11-22
+151,Mia Khan,34.0,Marketing,Marketing Manager,Toronto,6,103800,4.0,Yes,2020-07-16
+156,Liam Iyer,32.0,Marketing,Marketing Associate,New York,5,68700,3.5,Yes,2022-03-31
+143,Ingrid Novak,37.0,Marketing,Marketing Manager,London,9,106900,4.0,Yes,2024-09-03
+113,Carlos Novak,31.0,Sales,Sales Executive,Unknown,5,66900,4.0,Yes,2025-07-05
+109,Kofi Wilson,27.0,Data,Data Analyst,London,5,82900,4.0,No,2024-03-02
+189,Vikram Smith,22.0,Hr,HR Specialist,New York,0,54100,4.5,Yes,2026-05-31
+168,Chloe Wilson,31.0,Engineering,Engineering Manager,Unknown,6,173600,4.0,No,2024-01-07
+185,Emma Lopez,26.0,Hr,HR Specialist,Singapore,1,67500,2.5,Yes,2025-10-15
+186,Vikram Novak,23.0,Hr,HR Specialist,Singapore,0,53700,2.5,Yes,2025-12-30
+131,Sophia Brown,32.0,Sales,Sales Executive,New York,5,66300,3.5,No,2022-10-22
+114,Fatima Larsen,40.0,Marketing,Marketing Manager,Bangalore,16,123500,4.0,No,2020-06-28
+132,Kofi Nair,33.0,Engineering,Engineering Manager,London,10,179000,4.0,No,2020-12-13
+154,Chloe Brown,23.0,Sales,Sales Executive,London,0,58200,5.0,No,2026-03-25
+112,Vikram Lopez,36.0,Engineering,Engineering Manager,New York,11,179000,3.0,No,2021-10-01
+177,Sneha Mensah,27.0,Engineering,Senior Engineer,London,4,143200,2.5,No,2022-10-01
+192,Priya Iyer,32.0,Marketing,Marketing Associate,Bangalore,5,65300,5.0,Yes,2022-11-02
+133,Lucas Kumar,32.0,Engineering,Software Engineer,New York,9,104500,4.0,No,2025-05-19
+146,Sophia Khan,35.0,Engineering,Software Engineer,New York,9,107600,4.0,Yes,2022-09-22
+117,Meera Iyer,26.0,Sales,Sales Executive,New York,1,70200,4.0,Yes,2025-06-13
+128,Lucas Chen,38.0,Data,Data Scientist,London,12,144300,5.0,No,2019-08-14
+136,Fatima Reddy,32.0,Sales,Sales Manager,Toronto,8,118300,5.0,No,2021-11-11
+137,Chloe Garcia,40.0,Engineering,Software Engineer,Bangalore,15,118800,4.0,Yes,2024-11-05
+198,Ingrid Wilson,37.0,Data,Data Scientist,New York,11,135000,4.5,Yes,2020-03-20
+169,Omar Reddy,35.0,Marketing,Marketing Manager,London,8,103600,4.5,Yes,2021-10-11
+188,Elena Mensah,37.0,Engineering,Senior Engineer,Bangalore,12,154000,4.5,No,2018-01-17
+180,Arjun Reddy,43.0,Hr,HR Manager,Toronto,18,116700,3.5,Yes,2023-09-12
+174,Noah Lopez,35.0,Engineering,Software Engineer,Singapore,10,119400,2.5,Yes,2019-04-03
+147,Wei Kumar,28.0,Data,Data Analyst,New York,3,85400,3.5,Yes,2025-11-12
+183,Kofi Kumar,27.0,Data,Data Analyst,Toronto,0,73900,5.0,Yes,2026-03-18
+176,Carlos Lopez,23.0,Hr,HR Specialist,London,0,60300,3.0,No,2026-04-04
+160,Lucas Silva,28.0,Marketing,Marketing Associate,London,4,66600,4.0,Yes,2024-11-12
+140,Lucas Tanaka,32.0,Engineering,Software Engineer,Toronto,8,113000,4.0,No,2019-05-13
+172,Lucas Brown,35.0,Engineering,Software Engineer,Singapore,13,116800,3.5,No,2024-02-24
+153,Noah Iyer,33.0,Marketing,Marketing Manager,Singapore,11,116000,3.0,Yes,2023-06-16
+119,Ananya Brown,33.0,Hr,HR Specialist,Bangalore,5,74700,3.5,No,2025-09-12
+197,Lucas Smith,39.0,Data,Data Scientist,London,13,141900,3.5,Yes,2025-12-07
+165,Divya Patel,31.0,Engineering,Engineering Manager,Unknown,8,186000,4.5,No,2019-04-18
+155,Sophia Iyer,33.0,Sales,Sales Executive,Bangalore,5,72600,3.5,Yes,2024-10-20
+129,Fatima Wilson,30.0,Data,Data Analyst,London,4,92000,3.5,No,2024-12-16
+195,Yuki Mensah,30.0,Sales,Sales Executive,Singapore,5,66300,4.5,No,2021-01-18
+150,Priya Novak,35.0,Sales,Sales Manager,Toronto,11,119800,2.5,No,2024-09-26
+193,Chloe Sharma,27.0,Sales,Sales Executive,New York,1,61900,4.0,Yes,2026-03-28
+138,Ingrid Patel,32.0,Sales,Sales Executive,Bangalore,1,63200,4.0,No,2026-03-24
+149,Lucas Sharma,33.0,Engineering,Software Engineer,Toronto,7,112500,3.5,No,2025-06-19
+134,Arjun Mensah,28.0,Marketing,Marketing Associate,Toronto,4,66200,3.0,Yes,2022-01-12
+144,James Khan,32.0,Sales,Sales Executive,Singapore,5,66300,3.0,No,2022-05-04
+108,Ananya Smith,39.0,Hr,HR Manager,Bangalore,12,109000,4.5,No,2019-06-28
+163,James Smith,33.0,Engineering,Software Engineer,Bangalore,10,118600,4.0,No,2025-01-25
+173,Ivan Chen,32.0,Engineering,Senior Engineer,New York,11,149600,3.5,Yes,2023-04-21
+130,Vikram Patel,28.0,Engineering,Software Engineer,Unknown,5,98000,4.0,Yes,2022-08-26
+170,Karthik Lopez,35.0,Engineering,Software Engineer,Singapore,7,108300,5.0,No,2020-10-19
+152,Meera Wilson,36.0,Engineering,Software Engineer,Singapore,14,124900,2.5,Yes,2022-05-15
+102,Arjun Khan,31.0,Data,Data Scientist,New York,4,129300,5.0,No,2022-04-25
+161,Ivan Kumar,25.0,Marketing,Marketing Associate,London,3,56500,5.0,No,2024-03-15
+164,Arjun Tanaka,28.0,Data,Data Analyst,Singapore,4,90800,2.5,No,2025-12-26
+103,Omar Chen,34.0,Marketing,Marketing Manager,New York,9,103600,3.0,No,2026-02-28
+167,Amara Lopez,39.0,Engineering,Senior Engineer,London,11,156800,4.0,No,2019-09-07
+123,Omar Khan,25.0,Hr,HR Specialist,London,1,58900,3.5,No,2026-03-05
+182,Rahul Patel,41.0,Engineering,Senior Engineer,Singapore,18,160900,4.0,No,2022-06-04
+127,Divya Khan,23.0,Sales,Sales Executive,Bangalore,1,63900,2.5,Yes,2025-08-21
+115,Ananya Nair,25.0,Hr,HR Specialist,London,1,63400,3.5,Yes,2025-02-01
+145,Ingrid Larsen,31.0,Sales,Sales Manager,New York,8,106000,3.5,Yes,2019-09-13
+121,Liam Novak,34.0,Engineering,Software Engineer,London,6,107400,5.0,No,2021-12-03
+139,Rahul Lopez,27.0,Hr,HR Specialist,London,1,67900,3.5,No,2026-04-17
+200,Ivan Larsen,36.0,Engineering,Software Engineer,Toronto,13,123300,3.0,No,2018-08-11
+111,Rahul Iyer,24.0,Marketing,Marketing Associate,New York,1,66200,4.0,No,2025-11-05
+142,Ethan Reddy,30.0,Data,Data Analyst,Singapore,3,87600,4.0,No,2025-10-26
+175,Noah Patel,44.0,Engineering,Senior Engineer,Singapore,18,160400,4.0,No,2021-08-02
+120,Divya Sharma,27.0,Sales,Sales Executive,Singapore,5,70500,4.0,Yes,2024-07-20
+122,Ananya Tanaka,32.0,Engineering,Senior Engineer,Bangalore,4,142600,3.5,No,2026-02-05
+101,Ethan Garcia,39.0,Engineering,Software Engineer,Singapore,11,108800,3.0,No,2019-11-29
+157,Omar Patel,32.0,Data,Data Analyst,London,5,84900,4.0,No,2025-09-11
+104,Rahul Mensah,31.0,Engineering,Senior Engineer,Singapore,6,151600,5.0,Yes,2023-08-21
+125,Liam Khan,32.0,Data,Data Scientist,London,4,128700,4.0,Yes,2023-12-12

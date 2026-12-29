@@ -44,6 +44,21 @@ print(df[df['quantity']>100])#order_id 5077 has 500 and total paid is 651.56, so
 df.loc[df["order_id"]==5077,"quantity"]=5
 df.loc[df["order_id"]==5083,"quantity"]=1
 
+
+print(df[["total","discount_pct"]].isnull().sum()) #discount - 10, total - 18
+#Calculating discount percentage and filling it
+df["discount_pct"]=df["discount_pct"].fillna((1-df["total"]/(df["quantity"]*df["unit_price"])) * 100)
+df["discount_pct"]=df["discount_pct"].round(0)
+
+#Calculating total and filling them with the values
+df["total"]=df["total"].fillna(df["quantity"]*df["unit_price"]*(1-df["discount_pct"]/100))
+df["total"]=df["total"].round(2)
+
+#Order_ID-5020 has null in both total and discount
+df.loc[df["order_id"]==5020,"discount_pct"]=0
+df.loc[df["order_id"]==5020,"total"]=df['quantity']*df['unit_price']
+
+
 #saving the cleaned data to .csv file
 df.to_csv("orders_cleaned.csv",index=False)
 

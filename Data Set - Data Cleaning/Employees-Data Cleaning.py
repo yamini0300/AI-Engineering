@@ -81,3 +81,5 @@ print(df["remote"].unique())
 
 #Saving the cleaned .csv file
 df.to_csv("employees_cleaned.csv",index=False)
+
+print("Done")

@@ -9,7 +9,7 @@ print(df.describe(include="all")) #Statistical summary of numerical and categori
 
 # 1.Check duplicates and remove if any
 df.duplicated().sum()
-df = df.drop_duplicates().copy() 
+df=df.drop_duplicates().copy() 
 df
 
 #2. Removing the unnecessary spaces

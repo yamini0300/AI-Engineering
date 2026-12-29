@@ -239,3 +239,4 @@ np.savetxt('my_array.csv', y)
 loaded_csv = np.loadtxt('my_array.csv')
 print(loaded_csv)
 
+print("Numpy Fundamentals Completed Successfully")

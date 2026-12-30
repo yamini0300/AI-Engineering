@@ -17,13 +17,18 @@ orders()#calling the method
 import asyncio
 import time
 
+#Coroutine function - that can pause and resume
 async def api_call(i):
     print(f"API {i} is fetching the data..")
     await asyncio.sleep(2)
-    print(f"Data is fetched! for the api call: {i}")
+    print(f"Data is fetched! for the api call {i}")
 
 async def main():
     time1=time.perf_counter()
     await asyncio.gather(api_call(1),api_call(2),api_call(3))
     print(f"Total time taken:{time.perf_counter()-time1}")
-asyncio.run(main())
+asyncio.run(main()) #Starts an event loop, runs the main coroutine
+
+#Note: 
+#time.sleep() - Blocks the current thread
+#await asyncio.sleep() - Pauses the coroutine and lets other tasks run  

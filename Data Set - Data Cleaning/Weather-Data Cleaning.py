@@ -50,4 +50,6 @@ df.loc[invalid_temp] #Reading ID - 86 has -99 as max temp
 df['max_temp_c']=df['max_temp_c'].replace([-99,999],np.nan)
 
 #Saving the cleaned data
-df.to_csv("weather_cleaned.csv")
+df.to_csv("weather_cleaned.csv",index=False)
+
+print("Data cleaning is done")

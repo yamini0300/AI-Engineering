@@ -33,12 +33,12 @@ df['remote']=df["remote"].str.replace({'Y':'Yes','N':'No'})
 #4. Cleaning invalid age & Rating
 #Age
 df["age"].describe()
-df["age"] = pd.to_numeric(df["age"],errors="coerce") #Convert invalid values into NaN instead of raising an error
-invalid_age = (df["age"] < 18) | (df["age"] > 60) #legal working age
-print(df.loc[invalid_age, ["employee_id","name","age"]])
+df["age"]=pd.to_numeric(df["age"],errors="coerce") #Convert invalid values into NaN instead of raising an error
+invalid_age = (df["age"]<18)|(df["age"]>60) #legal working age
+print(df.loc[invalid_age,["employee_id","name","age"]])
 #Employee_ID 192 and 144 are of age 230 and -5 respectively
 import numpy as np
-df.loc[invalid_age, "age"] = np.nan #Replacing with NaN
+df.loc[invalid_age,"age"] = np.nan #Replacing with NaN
 #Replacing NaN with Median value
 median_age=df["age"].median()
 df["age"]=df["age"].fillna(median_age)
@@ -46,8 +46,6 @@ df["age"]=df["age"].fillna(median_age)
 #Rating
 df["rating"].isnull().sum()
 df["rating"]=df["rating"].fillna(df["rating"].median())
-
-
 
 #5. Cleaning salary values
 df["salary_usd"].describe()

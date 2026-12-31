@@ -1,4 +1,4 @@
-#synchronous program
+# #synchronous program
 import time
 def make_coffee():
     print("Coffee making..")
@@ -20,7 +20,7 @@ boil_egg()
 
 print("Total execution time:",time.perf_counter()-Start_time)
 
-#Converting sync to async pgm
+# #Converting sync to async pgm
 import asyncio
 import time
 async def make_coffee():
@@ -40,10 +40,10 @@ async def main():
     Start_time=time.perf_counter()
     await asyncio.gather(make_coffee(), make_toast(), boil_egg())
     print(f"Total execution time: {round(time.perf_counter()-Start_time,3)}")
-asyncio.run(main())
+# asyncio.run(main())
 
 
-#Task - 4
+# #Task - 4
 import time
 import asyncio
 
@@ -70,7 +70,7 @@ async def main():
 asyncio.run(main())
 
 
-# Task 5
+# # Task 5
 import time
 import asyncio
 async def fetch_customers():
@@ -100,3 +100,18 @@ async def main():
     print(combined_data)
 asyncio.run(main())
 
+#Semaphore
+import asyncio
+import time
+sem = asyncio.Semaphore(2)
+async def fetch_data(task_id):
+    async with sem:
+        print(f"Task {task_id} started")
+        await asyncio.sleep(2)
+        print(f"Task {task_id} completed")
+async def main():
+    start=time.perf_counter()
+    tasks = [fetch_data(i) for i in range(1, 7)]
+    await asyncio.gather(*tasks)
+    print(f"Total time taken: {round(time.perf_counter()-start,2)}")
+asyncio.run(main())
